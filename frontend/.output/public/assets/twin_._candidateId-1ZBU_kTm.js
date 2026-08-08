@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-BdxMnOeJ.js";var t=e(),n=({error:e})=>(0,t.jsxs)(`div`,{className:`twin-card p-6 text-sm text-muted-foreground`,children:[`Could not load this twin: `,e.message]});export{n as errorComponent};

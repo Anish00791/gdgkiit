@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-BdxMnOeJ.js";var t=e(),n=({error:e})=>(0,t.jsx)(`div`,{role:`alert`,className:`twin-card p-6 text-sm text-danger`,children:e.message});export{n as errorComponent};

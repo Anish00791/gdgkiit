@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-BdxMnOeJ.js";var t=e(),n=()=>(0,t.jsx)(`div`,{className:`twin-card p-6 text-sm`,children:`No twins to compare.`});export{n as notFoundComponent};
